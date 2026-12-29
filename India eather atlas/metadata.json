@@ -1,0 +1,6 @@
+{
+  "name": "India Weather Atlas",
+  "description": "Interactive Indian states and union territories weather observatory with live Open-Meteo telemetry, typewriter welcome widget, and 5-second temperature-driven visual effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
