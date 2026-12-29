@@ -1,9 +1,7 @@
 
-# Run and deploy your AI Studio app
+# Run and deploy AI studio app
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/1c714d4e-2b87-4df3-9402-c2806cf70d82
+View the app in AI Studio: https://ai.studio/apps/1c714d4e-2b87-4df3-9402-c2806cf70d82
 
 ## Run Locally
 
